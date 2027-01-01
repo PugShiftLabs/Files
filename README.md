@@ -6,9 +6,9 @@ A lightweight, ad-free file manager for Android phones and tablets. Browse files
 
 ## Download
 
-**Version 0.9.0** · Android 8.0 or later · APK 4.92 MiB
+**Version 0.9.1** · Android 8.0 or later · APK 4.92 MiB
 
-[Download APK](https://github.com/PugShiftLabs/Files/releases/download/v0.9.0/PS-Files-Mobile-0.9.0.apk) · [SHA-256 checksum](https://github.com/PugShiftLabs/Files/releases/download/v0.9.0/SHA256SUMS.txt)
+[Download APK](https://github.com/PugShiftLabs/Files/releases/download/v0.9.1/PS-Files-Mobile-0.9.1.apk) · [SHA-256 checksum](https://github.com/PugShiftLabs/Files/releases/download/v0.9.1/SHA256SUMS.txt)
 
 Install the APK directly on your Android device. If Android asks, allow installation from the selected source. Existing signed installations can be updated without uninstalling the app.
 
@@ -59,9 +59,9 @@ Install the APK directly on your Android device. If Android asks, allow installa
 
 ## Current scope
 
-Cloud storage and non-SMB network protocols are temporarily read-only in version 0.9.0. Copy to local/removable storage or a writable SMB share. USB media must use a file system supported by Android. Cloud connections are subject to each provider's policies. Mail.ru requires an app password and Nextcloud requires HTTPS. Office previews are simplified and do not guarantee original document layout. Media playback depends on the device and codec support.
+Cloud storage and non-SMB network protocols are temporarily read-only in version 0.9.1. Copy to local/removable storage or a writable SMB share. USB media must use a file system supported by Android. Cloud connections are subject to each provider's policies. Mail.ru requires an app password and Nextcloud requires HTTPS. Office previews are simplified and do not guarantee original document layout. Media playback depends on the device and codec support.
 
-This repository distributes application binaries and documentation. The original app source code is not published. Third-party components retain their respective licenses; [notices](https://github.com/PugShiftLabs/Files/releases/download/v0.9.0/THIRD-PARTY-NOTICES.zip) are available with the release and included in the APK.
+This repository distributes application binaries and documentation. The original app source code is not published. Third-party components retain their respective licenses; [notices](https://github.com/PugShiftLabs/Files/releases/download/v0.9.1/THIRD-PARTY-NOTICES.zip) are available with the release and included in the APK.
 
 ## Feedback
 
